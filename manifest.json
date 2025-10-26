@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Tabnummern anzeigen",
+  "version": "1.0",
+  "description": "Ersetzt den Tabtitel durch die Tabnummer",
+  "permissions": ["tabs", "scripting", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
